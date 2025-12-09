@@ -1,1 +1,2 @@
-print("Hello")
+var = "Hi"
+print(var)
